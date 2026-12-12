@@ -18,6 +18,7 @@
     const count = papers.filter((paper) => !paper.hidden).length;
     status.textContent = `${count} ${selected ? "selected" : "total"} publications`;
   });
+  filter.querySelector('[data-filter="selected"]').click();
 
   document.querySelectorAll('.news-list a[href^="#paper-"]').forEach((link) => {
     link.addEventListener("click", () => {

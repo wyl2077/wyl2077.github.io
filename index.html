@@ -215,13 +215,13 @@
           <div class="section-heading">
             <h2 id="publications-heading">Publications</h2>
             <div class="publication-filter" role="group" aria-label="Filter publications" hidden>
-              <button type="button" data-filter="all" aria-pressed="true" aria-controls="publication-list"
+              <button type="button" data-filter="all" aria-pressed="false" aria-controls="publication-list"
                 >All</button
               >
               <button
                 type="button"
                 data-filter="selected"
-                aria-pressed="false"
+                aria-pressed="true"
                 aria-controls="publication-list"
                 >Selected</button
               >
@@ -237,6 +237,31 @@
 
           <div class="publication-wrap">
             <div class="publication-list" id="publication-list">
+              <article class="pub-row" id="paper-oneexo" aria-labelledby="title-oneexo">
+                <div class="pub-content" style="grid-column: 1 / -1">
+                  <h3 class="papertitle" id="title-oneexo"
+                    ><a href="https://arxiv.org/abs/2612.10940"
+                      >OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric
+                      Imagination</a
+                    ></h3
+                  >
+                  <div class="pub-authors"
+                    >Xuhang Chen, Yinghao Li, Zhizhao Liang, Yuanxiao Liu, Tianyu Li, Dan Niu,
+                    <strong>Yi-Lin Wei</strong>,
+                    <a href="https://www.isee-ai.cn/~zhwshi/">Wei-Shi Zheng</a></div
+                  >
+                  <div class="pub-meta"><em>Arxiv</em>, 2026</div>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2612.10940">arXiv page</a>
+                  </div>
+                  <div class="pub-summary"
+                    >A real-to-sim-to-real framework that uses one real-world manipulation demonstration per
+                    task to synthesize humanoid loco-manipulation data and learn body-aware exocentric scene
+                    representations from onboard observations.</div
+                  >
+                </div>
+              </article>
+
               <article class="pub-row" id="paper-trapvla" aria-labelledby="title-trapvla">
                 <div class="pub-media">
                   <div class="media-frame">
@@ -944,14 +969,7 @@
         <section class="content-section service-section" id="service" aria-labelledby="service-heading">
           <h2 id="service-heading">Academic Service</h2>
           <dl class="service-list">
-            <div
-              ><dt>Conference reviewer</dt
-              ><dd
-                >CVPR 2025-2026, NeurIPS 2024-2025, ICLR 2025-2026, ICML 2025-2026, ICCV 2025, ECCV 2026, CoRL
-                2025, IROS 2026.</dd
-              ></div
-            >
-            <div><dt>Journal reviewer</dt><dd>RA-L.</dd></div>
+            <div><dt>Reviewer</dt><dd>CVPR, NeurIPS, ICLR, ICML, ICCV, ECCV, CoRL, IROS, RA-L, RSS.</dd></div>
           </dl>
         </section>
       </main>
