@@ -447,6 +447,20 @@ h2::after {
   margin: 0;
   font-size: 15px;
 }
+.service-review-groups {
+  display: grid;
+  gap: 12px;
+}
+.service-review-groups > div {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 16px;
+  align-items: baseline;
+}
+.service-review-groups > div > span:first-child {
+  color: var(--muted);
+  font-size: 14px;
+}
 .site-footer {
   display: flex;
   align-items: center;
@@ -693,6 +707,16 @@ h2::after {
   .service-list > div {
     display: block;
     margin-bottom: 18px;
+  }
+  .service-review-groups > div {
+    display: block;
+  }
+  .service-review-groups > div + div {
+    margin-top: 10px;
+  }
+  .service-review-groups > div > span:first-child {
+    display: block;
+    margin-bottom: 3px;
   }
   .service-list dt {
     margin-bottom: 5px;
