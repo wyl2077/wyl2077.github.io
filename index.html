@@ -83,6 +83,14 @@
           <h2 id="news-heading">Recent News</h2>
           <ul class="news-list">
             <li
+              ><time datetime="2026-12">Dec 2026</time
+              ><span
+                >Three papers accepted at <strong>ICLR 2027</strong>:
+                <a href="#paper-taskwam">TaskWAM</a>, <a href="#paper-omniinteract">OmniInteract</a>, and
+                <a href="#paper-dynamicmanip">DynamicManip</a>.</span
+              ></li
+            >
+            <li
               ><time datetime="2026-10">Oct 2026</time
               ><span
                 ><a href="#paper-bidexgrasp">BiDexGrasp</a> selected for a
@@ -237,6 +245,123 @@
 
           <div class="publication-wrap">
             <div class="publication-list" id="publication-list">
+              <article class="pub-row highlighted" id="paper-taskwam" aria-labelledby="title-taskwam">
+                <div class="pub-media">
+                  <div class="media-frame">
+                    <img
+                      class="pub-figure"
+                      src="images/taskwam-cover.webp"
+                      alt="TaskWAM overview across robot manipulation tasks"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+                <div class="pub-content">
+                  <h3 class="papertitle" id="title-taskwam"
+                    ><a href="https://arxiv.org/abs/2610.28431"
+                      >Plausible Future, Wrong Choice: Steering World-Action Models toward Intended Future</a
+                    ></h3
+                  >
+                  <div class="pub-authors"
+                    >Zhuohao Li, Jiawei He, Yuxuan Yan, Lang Zhou, Yinghao Li, Yanrui Li, Tianyu Zhang, Yi-Yang
+                    Song, Xirui Wu, <strong>Yi-Lin Wei</strong>, Fating Hong, Qing Zhang, Zhilin Zhao, Jingdong
+                    Wang, Wei-Shi Zheng</div
+                  >
+                  <div class="pub-meta"><em>ICLR</em>, 2027</div>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2610.28431">arXiv page</a>
+                    <span class="divider">/</span>
+                    <a href="https://isee-laboratory.github.io/TaskWAM/">project page</a>
+                  </div>
+                  <div class="pub-summary"
+                    >TaskWAM uses task requirement and execution-progress tokens to steer world-action models
+                    toward the intended stage in long-horizon manipulation.</div
+                  >
+                </div>
+              </article>
+
+              <article class="pub-row highlighted" id="paper-omniinteract" aria-labelledby="title-omniinteract">
+                <div class="pub-media">
+                  <div class="media-frame">
+                    <img
+                      class="pub-figure"
+                      src="images/omniinteract.webp"
+                      alt="Two humanoid robots performing a whole-body interaction"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+                <div class="pub-content">
+                  <h3 class="papertitle" id="title-omniinteract"
+                    ><a href="https://arxiv.org/abs/2610.26043"
+                      >OmniInteract: Towards Unified Whole-Body Interaction Control for Dual Humanoids</a
+                    ></h3
+                  >
+                  <div class="pub-authors"
+                    >Yinghao Li, Tianyu Zhang, Zhuohao Li, <strong>Yi-Lin Wei</strong>, Fa-Ting Hong, Qing Zhang,
+                    <a href="https://www.isee-ai.cn/~zhwshi/">Wei-Shi Zheng</a></div
+                  >
+                  <div class="pub-meta"><em>ICLR</em>, 2027</div>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2610.26043">arXiv page</a>
+                    <span class="divider">/</span>
+                    <a href="https://calvinyhli.github.io/omniinteract.github.io/">project page</a>
+                  </div>
+                  <div class="pub-summary"
+                    >A surface-aware retargeting and partner-conditioned control framework for coordinated
+                    whole-body interaction between two humanoid robots.</div
+                  >
+                </div>
+              </article>
+
+              <article
+                class="pub-row highlighted"
+                id="paper-dynamicmanip"
+                aria-labelledby="title-dynamicmanip"
+              >
+                <div class="pub-media">
+                  <div class="media-frame">
+                    <img
+                      class="static-figure"
+                      src="images/dynamicmanip.png"
+                      alt="DynamicManip preview"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+                <div class="pub-content">
+                  <h3 class="papertitle" id="title-dynamicmanip"
+                    ><a href="https://arxiv.org/abs/2608.01452"
+                      >DynamicManip: Enabling Dynamic Manipulation from a Single Static Demonstration</a
+                    ></h3
+                  >
+                  <div class="pub-authors"
+                    ><a href="https://liaohr9.github.io/">Haoran Liao*</a>, Pengyue Wang*,
+                    <a href="https://github.com/Rain-Shuoyu">Shuoyu Chen*</a>, Kehan Cheng, Xuhang Chen, Yuhao
+                    Lin, <a href="https://frenkielm.github.io/">Mu Lin</a>, Zhizhao Liang, Xiaoyi Fan,
+                    <a href="https://chengyi-xing.com/">Chengyi Xing</a>,
+                    <a href="https://automation.seu.edu.cn/nd/list.htm">Dan Niu</a>,
+                    <strong>Yi-Lin Wei†</strong>,
+                    <a href="https://www.isee-ai.cn/~zhwshi/">Wei-Shi Zheng</a></div
+                  >
+                  <div class="pub-meta"><em>ICLR</em>, 2027</div>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2608.01452">arXiv page</a>
+                    <span class="divider">/</span>
+                    <a href="https://liaohr9.github.io/DynamicManip/">project page</a>
+                    <span class="divider">/</span>
+                    <a href="https://github.com/liaohr9/DynamicManip">code</a>
+                  </div>
+                  <div class="pub-summary"
+                    >A static-to-dynamic augmentation pipeline and dynamic-aware adaptive policy that enable
+                    robots to learn dynamic manipulation from a single static demonstration.</div
+                  >
+                </div>
+              </article>
+
               <article class="pub-row highlighted" id="paper-oneexo" aria-labelledby="title-oneexo">
                 <div class="pub-media">
                   <div class="media-frame">
@@ -313,52 +438,6 @@
                   <div class="pub-summary"
                     >A configured failure trapping framework for VLA models with stealthy textual triggers,
                     TrapEngine, TrapEval, and Trap-LIBERO / Trap-RoboTwin benchmarks.</div
-                  >
-                </div>
-              </article>
-
-              <article
-                class="pub-row highlighted"
-                id="paper-dynamicmanip"
-                aria-labelledby="title-dynamicmanip"
-              >
-                <div class="pub-media">
-                  <div class="media-frame">
-                    <img
-                      class="static-figure"
-                      src="images/dynamicmanip.png"
-                      alt="DynamicManip preview"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  </div>
-                </div>
-                <div class="pub-content">
-                  <h3 class="papertitle" id="title-dynamicmanip"
-                    ><a href="https://arxiv.org/abs/2608.01452"
-                      >DynamicManip: Enabling Dynamic Manipulation from a Single Static Demonstration</a
-                    ></h3
-                  >
-                  <div class="pub-authors"
-                    ><a href="https://liaohr9.github.io/">Haoran Liao*</a>, Pengyue Wang*,
-                    <a href="https://github.com/Rain-Shuoyu">Shuoyu Chen*</a>, Kehan Cheng, Xuhang Chen, Yuhao
-                    Lin, <a href="https://frenkielm.github.io/">Mu Lin</a>, Zhizhao Liang, Xiaoyi Fan,
-                    <a href="https://chengyi-xing.com/">Chengyi Xing</a>,
-                    <a href="https://automation.seu.edu.cn/nd/list.htm">Dan Niu</a>,
-                    <strong>Yi-Lin Wei†</strong>,
-                    <a href="https://www.isee-ai.cn/~zhwshi/">Wei-Shi Zheng</a></div
-                  >
-                  <div class="pub-meta"><em>Arxiv</em>, 2026</div>
-                  <div class="pub-links">
-                    <a href="https://arxiv.org/abs/2608.01452">arXiv page</a>
-                    <span class="divider">/</span>
-                    <a href="https://liaohr9.github.io/DynamicManip/">project page</a>
-                    <span class="divider">/</span>
-                    <a href="https://github.com/liaohr9/DynamicManip">code</a>
-                  </div>
-                  <div class="pub-summary"
-                    >A static-to-dynamic augmentation pipeline and dynamic-aware adaptive policy that enable
-                    robots to learn dynamic manipulation from a single static demonstration.</div
                   >
                 </div>
               </article>
